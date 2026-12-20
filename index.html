@@ -2,1169 +2,903 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vijayabalan Muthusamy - IT Infrastructure, Cloud Operations and Technology Leadership Portfolio">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vijayabalan Muthusamy - IT Infrastructure, Cloud Operations, Network Security and Technology Leadership Portfolio">
+<title>Vijayabalan Muthusamy | IT Infrastructure Portfolio</title>
 
-    <title>Vijayabalan Muthusamy | IT Infrastructure Portfolio</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #f3f7fa;
-            color: #263746;
-            line-height: 1.7;
-        }
-
-        /* Navigation */
-
-        nav {
-            background: #102943;
-            color: white;
-            padding: 18px 6%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-
-        nav h2 {
-            font-size: 24px;
-        }
-
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 25px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 15px;
-        }
-
-        nav a:hover {
-            color: #72c5f5;
-        }
-
-        /* Homepage introduction */
-
-        .hero {
-            background: linear-gradient(120deg, #102943, #174c78);
-            color: white;
-            padding: 75px 8%;
-            min-height: 480px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 45px;
-        }
-
-        .hero-content {
-            flex: 1;
-            text-align: center;
-        }
-
-        .hero-content h1 {
-            font-size: 43px;
-            margin-bottom: 15px;
-        }
-
-        .hero-content h2 {
-            font-size: 23px;
-            font-weight: normal;
-            color: #82d0ff;
-            margin-bottom: 20px;
-        }
-
-        .hero-content p {
-            font-size: 19px;
-            margin-bottom: 25px;
-        }
-
-        .button {
-            display: inline-block;
-            background: white;
-            color: #174c78;
-            padding: 13px 30px;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 10px;
-        }
-
-        .button:hover {
-            background: #dceefa;
-        }
-
-        /* Profile photograph */
-
-        .hero-photo {
-            width: 270px;
-            height: 270px;
-            flex-shrink: 0;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 5px solid white;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
-        }
-
-        .hero-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center 25%;
-            display: block;
-        }
-
-        /* Main sections */
-
-        section {
-            max-width: 1250px;
-            margin: 45px auto;
-            padding: 35px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
-        }
-
-        section h2 {
-            color: #176092;
-            font-size: 30px;
-            margin-bottom: 22px;
-        }
-
-        section h3 {
-            color: #245477;
-            margin: 20px 0 10px;
-            font-size: 21px;
-        }
-
-        section p {
-            margin-bottom: 15px;
-            font-size: 17px;
-        }
-
-        /* Professional statistics */
-
-.professional-summary {
-  background: #f3f8fb;
-  padding: 30px;
-  margin: 30px 0;
-  border-left: 5px solid #278da3;
-  border-radius: 10px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.professional-summary h2 {
-  color: #173b59;
-  margin-top: 0;
-  margin-bottom: 20px;
-  text-align: center;
+html {
+    scroll-behavior: smooth;
 }
 
-.professional-summary p {
-  color: #333333;
-  font-size: 15px;
-  line-height: 1.8;
-  margin-bottom: 15px;
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f7fa;
+    color: #263746;
+    line-height: 1.7;
 }
 
-@media (max-width: 768px) {
-  .professional-summary {
-    padding: 20px;
-  }
+/* Navigation */
+nav {
+    background: #102943;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-        /* Leadership */
-
-        .leadership-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-        }
-
-        .leadership-card {
-            background: #e8f3fb;
-            padding: 25px;
-            border-radius: 10px;
-        }
-
-        .leadership-card h3 {
-            margin-top: 5px;
-        }
-
-        .leadership-number {
-            color: #176092;
-            font-size: 36px;
-            font-weight: bold;
-        }
-
-        /* Technical skills */
-
-
-.skills-section {
-  padding: 40px 20px;
+nav h2 {
+    font-size: 23px;
 }
 
-.skills-section h2 {
-  text-align: center;
-  color: #173b59;
-  margin-bottom: 30px;
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
 }
 
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
 }
 
-.skill-card {
-  background: #ffffff;
-  padding: 22px;
-  border-radius: 10px;
-  border-left: 4px solid #278da3;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+nav a:hover {
+    color: #72c5f5;
 }
 
-.skill-card h3 {
-  color: #173b59;
-  font-size: 18px;
-  margin-top: 0;
+/* Hero */
+.hero {
+    background: linear-gradient(120deg, #102943, #174c78);
+    color: white;
+    padding: 70px 8%;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
 }
 
-.skill-card ul {
-  padding-left: 20px;
-  line-height: 1.8;
+.hero-content {
+    flex: 1;
 }
 
-@media (max-width: 768px) {
-  .skills-grid {
-    grid-template-columns: 1fr;
-  }
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
 }
 
- /* Certification */
-        
-.certifications-section {
-  padding: 40px 20px;
-}
-
-.certifications-section h2 {
-  text-align: center;
-  color: #173b59;
-  margin-bottom: 30px;
-}
-
-.certifications-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.certification-card {
-  background: #ffffff;
-  padding: 22px;
-  border-radius: 10px;
-  border-left: 4px solid #278da3;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
-}
-
-.featured-certification {
-  border-left-color: #d49a28;
-}
-
-.certification-card h3 {
-  color: #173b59;
-  margin-top: 0;
-  font-size: 18px;
-}
-
-.certification-provider,
-.certification-date {
-  color: #666666;
-  font-size: 14px;
-}
-
-.certification-status {
-  display: inline-block;
-  background: #e8f3f6;
-  color: #17677a;
-  padding: 5px 10px;
-  border-radius: 5px;
-  font-size: 12px;
-  margin-top: 8px;
-}
-
-@media (max-width: 768px) {
-  .certifications-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-        /* Projects */
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 22px;
-        }
-
-        .project-card {
-            background: #f3f7fa;
-            padding: 25px;
-            border-left: 5px solid #2588bd;
-            border-radius: 8px;
-        }
-
-        .project-card h3 {
-            margin-top: 0;
-        }
-
-/* Professional Experience Timeline */
-
-.experience-section {
-    max-width: 1150px;
-    margin: 60px auto;
-    padding: 40px 25px;
-}
-
-.experience-section h2 {
-    text-align: center;
-    color: #173b5e;
-    font-size: 32px;
-    margin-bottom: 45px;
-}
-
-.experience-timeline {
-    position: relative;
-    max-width: 950px;
-    margin: auto;
-}
-
-.experience-card {
-    background: #ffffff;
-    border-left: 5px solid #2383a5;
-    border-radius: 12px;
-    padding: 28px 32px;
-    margin-bottom: 25px;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.experience-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
-}
-
-.experience-card h3 {
-    color: #173b5e;
+.hero-content h2 {
     font-size: 22px;
-    margin: 0 0 10px;
-}
-
-.experience-card h4 {
-    color: #2383a5;
-    font-size: 17px;
-    margin: 0 0 12px;
-}
-
-.experience-meta {
-    color: #777;
-    font-size: 15px;
+    font-weight: normal;
+    color: #82d0ff;
     margin-bottom: 18px;
 }
 
-.experience-card ul {
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.button {
+    display: inline-block;
+    background: white;
+    color: #174c78;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background: #dceefa;
+}
+
+.hero-photo {
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+
+/* Main sections */
+section {
+    max-width: 1250px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+    scroll-margin-top: 85px;
+}
+
+section h2 {
+    color: #176092;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+section h3 {
+    color: #245477;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+section p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Metrics */
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.metric {
+    background: #e8f3fb;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.metric strong {
+    display: block;
+    color: #176092;
+    font-size: 30px;
+}
+
+.metric span {
+    font-size: 14px;
+}
+
+/* Leadership */
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.leadership-card {
+    background: #e8f3fb;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.leadership-card h3 {
+    margin-top: 8px;
+}
+
+.leadership-number {
+    color: #176092;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* Experience */
+.experience-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.experience-card {
+    background: #fff;
+    border-left: 4px solid #278da3;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.experience-card h3 {
+    margin: 0 0 8px;
+}
+
+.experience-card h4 {
+    color: #278da3;
+    margin-bottom: 8px;
+}
+
+.experience-meta {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.experience-card ul,
+.project-card ul,
+.skill-card ul {
     padding-left: 20px;
-    margin-bottom: 0;
 }
 
-.experience-card li {
-    color: #333;
-    line-height: 1.7;
-    margin-bottom: 9px;
+.experience-card li,
+.project-card li,
+.skill-card li {
+    margin-bottom: 5px;
+    font-size: 14px;
 }
 
+/* Skills and certifications */
+.skills-grid,
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.skill-card,
+.cert-card {
+    background: #fff;
+    padding: 22px;
+    border-left: 4px solid #278da3;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.skill-card h3,
+.cert-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.cert-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.cert-card.primary {
+    border-left-color: #d2a12e;
+}
+
+.cert-status {
+    display: inline-block;
+    background: #e6f3f4;
+    color: #246477;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* Projects */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.project-card {
+    background: #f3f8fb;
+    padding: 25px;
+    border-left: 4px solid #278da3;
+    border-radius: 10px;
+}
+
+.project-tech {
+    color: #174c78;
+    margin: 8px 0 15px;
+    font-size: 15px;
+}
+
+/* Services */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.service-card {
+    background: #e8f3fb;
+    padding: 22px;
+    border-radius: 10px;
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background: #102943;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+    margin-top: 45px;
+}
+
+footer a {
+    color: #82d0ff;
+    text-decoration: none;
+}
+
+/* Responsive layout */
 @media (max-width: 768px) {
-    .experience-section {
-        padding: 30px 16px;
+    nav {
+        flex-direction: column;
+        gap: 12px;
     }
 
-    .experience-section h2 {
-        font-size: 27px;
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
     }
 
-    .experience-card {
-        padding: 22px 18px;
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 45px 7%;
     }
 
-    .experience-card h3 {
-        font-size: 20px;
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-photo {
+        width: 210px;
+        height: 210px;
+    }
+
+    section {
+        margin: 22px 12px;
+        padding: 23px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .leadership-grid,
+    .skills-grid,
+    .cert-grid,
+    .services-grid {
+        grid-template-columns: 1fr;
     }
 }
 
-        /* Services */
-
-        .services-list {
-            padding-left: 25px;
-        }
-
-        .services-list li {
-            margin-bottom: 10px;
-            font-size: 17px;
-        }
-
-        /* Footer */
-
-        footer {
-            background: #102943;
-            color: white;
-            text-align: center;
-            padding: 30px 15px;
-            margin-top: 50px;
-        }
-
-        footer p {
-            margin: 5px;
-        }
-
-        /* Mobile responsive */
-
-        @media (max-width: 768px) {
-
-            nav {
-                flex-direction: column;
-                gap: 12px;
-            }
-
-            nav ul {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 12px;
-            }
-
-            .hero {
-                flex-direction: column-reverse;
-                padding: 45px 20px;
-            }
-
-            .hero-photo {
-                width: 210px;
-                height: 210px;
-            }
-
-            .hero-content h1 {
-                font-size: 30px;
-            }
-
-            .hero-content h2 {
-                font-size: 18px;
-            }
-
-            .stats {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .leadership-grid,
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-
-            section {
-                margin: 20px 12px;
-                padding: 22px;
-            }
-        }
-    </style>
-
+@media (max-width: 420px) {
+    .metrics {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- Navigation -->
+<!-- Navigation -->
+<nav>
+    <h2>VM | Portfolio</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+    </ul>
+</nav>
 
-    <nav>
-        <h2>VM | Portfolio</h2>
+<!-- Homepage -->
+<header class="hero">
+    <div class="hero-content">
+        <h1>Vijayabalan Muthusamy</h1>
+        <h2>IT Infrastructure | Cloud Operations | Network & Security</h2>
+        <p>
+            IT Infrastructure and Technology Professional with 21+ years
+            of overall experience in enterprise IT operations,
+            infrastructure implementation and team leadership.
+        </p>
+        <a class="button" href="#experience">Explore My Experience</a>
+    </div>
 
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#leadership">Leadership</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#services">Services</a></li>
-        </ul>
-    </nav>
-
-    <!-- Homepage Introduction -->
-
-    <header class="hero">
-
-        <div class="hero-content">
-
-            <h1>Vijayabalan Muthusamy</h1>
-
-            <h2>
-                IT Infrastructure | Cloud Operations |
-                Technology Leadership
-            </h2>
-
-            <p>
-                21+ Years of Overall IT Experience |
-                10+ Years in Infrastructure
-            </p>
-
-            <a href="#about" class="button">
-                Explore My Portfolio
-            </a>
-
-        </div>
-
-        <div class="hero-photo">
-
-            <img
-                src="./profile-photo.JPG"
-                alt="Vijayabalan Muthusamy - IT Infrastructure Professional"
-            >
-
-        </div>
-
-    </header>
-
-    <!-- Professional Profile -->
+    <div class="hero-photo">
+        <img src="profile-photo.jpg" alt="Vijayabalan Muthusamy">
+    </div>
+</header>
 
 <!-- Professional Profile -->
+<section id="about">
+    <h2>Professional Profile</h2>
 
-<section class="section" id="about">
+    <p>
+        I am an IT Infrastructure and Technology Professional with
+        21+ years of overall IT experience, including 10+ years
+        of experience in IT infrastructure administration,
+        operations and leadership.
+    </p>
 
-  <h2>Professional Profile</h2>
+    <p>
+        I have extensive experience managing enterprise IT environments,
+        including Windows Server, Linux, Active Directory, Nutanix,
+        VMware, network infrastructure and firewall administration.
+    </p>
 
-  <p>
-    I am an IT Infrastructure and Technology Professional with 21+ years
-    of overall IT experience, including 10+ years of experience in IT
-    infrastructure administration, operations and leadership.
-  </p>
+    <p>
+        Throughout my career, I have been involved in infrastructure
+        implementations, enterprise migrations, data centre operations,
+        network management, security administration and multi-site
+        IT infrastructure support.
+    </p>
 
-  <p>
-    I have extensive experience managing enterprise IT environments,
-    including Windows Server, Linux, Active Directory, Nutanix, VMware,
-    network infrastructure and firewall administration.
-  </p>
+    <p>
+        I have led infrastructure teams, managed 15 direct team members
+        and coordinated technical operations across a broader group
+        of 40+ engineers across multiple locations.
+    </p>
 
-  <p>
-    Throughout my career, I have been involved in infrastructure
-    implementations, enterprise migrations, data centre operations,
-    network management, security administration and multi-site IT
-    infrastructure support.
-  </p>
+    <p>
+        I have independently implemented Nutanix infrastructure,
+        enterprise network solutions, VLAN segmentation, SonicWall
+        firewall high availability and GitLab CE administration.
+    </p>
 
-  <p>
-    I have led infrastructure teams, managed 15 direct team members
-    and coordinated technical operations across a broader group of
-    40+ engineers across multiple locations.
-  </p>
+    <p>
+        I am an AWS Certified CloudOps Engineer – Associate and
+        continue to develop my expertise in cloud operations,
+        Linux administration, DevOps and infrastructure automation.
+    </p>
 
-  <p>
-    I have independently implemented Nutanix infrastructure, enterprise
-    network solutions, VLAN segmentation, SonicWall firewall HA and
-    GitLab CE administration.
-  </p>
+    <p>
+        I am passionate about learning new technologies, solving
+        complex infrastructure challenges and helping organisations
+        build reliable, secure and efficient IT environments.
+    </p>
 
-  <p>
-    I am an AWS Certified CloudOps Engineer – Associate and continue
-    to develop my expertise in cloud operations, Linux administration,
-    DevOps and infrastructure automation.
-  </p>
-
-  <p>
-    I am passionate about learning new technologies, solving complex
-    infrastructure challenges and helping organisations build reliable,
-    secure and efficient IT environments.
-  </p>
-
-  <div class="metrics">
-
-    <div class="metric">
-      <strong>21+</strong>
-      <span>Years Overall Experience</span>
+    <div class="metrics">
+        <div class="metric">
+            <strong>21+</strong>
+            <span>Years Overall Experience</span>
+        </div>
+        <div class="metric">
+            <strong>12+</strong>
+            <span>Locations Supported</span>
+        </div>
+        <div class="metric">
+            <strong>50+</strong>
+            <span>Physical Servers</span>
+        </div>
+        <div class="metric">
+            <strong>200+</strong>
+            <span>Virtual Machines</span>
+        </div>
     </div>
-
-    <div class="metric">
-      <strong>12+</strong>
-      <span>Locations Supported</span>
-    </div>
-
-    <div class="metric">
-      <strong>50+</strong>
-      <span>Physical Servers</span>
-    </div>
-
-    <div class="metric">
-      <strong>200+</strong>
-      <span>Virtual Machines</span>
-    </div>
-
-  </div>
-
 </section>
 
-    </section>
+<!-- Leadership -->
+<section id="leadership">
+    <h2>Leadership & Team Management</h2>
 
-    <!-- Leadership -->
-
-    <section id="leadership">
-
-        <h2>Leadership & Team Management</h2>
-
-        <div class="leadership-grid">
-
-            <div class="leadership-card">
-
-                <div class="leadership-number">15</div>
-
-                <h3>Direct Team Members</h3>
-
-                <p>
-                    Team leadership, work allocation,
-                    operational monitoring, technical guidance
-                    and performance feedback.
-                </p>
-
-            </div>
-
-            <div class="leadership-card">
-
-                <div class="leadership-number">40+</div>
-
-                <h3>Cross-site Engineering Coordination</h3>
-
-                <p>
-                    Broader technical leadership, coordination,
-                    technical support and knowledge sharing
-                    across multiple locations.
-                </p>
-
-            </div>
-
+    <div class="leadership-grid">
+        <div class="leadership-card">
+            <div class="leadership-number">15</div>
+            <h3>Direct Team Members</h3>
+            <p>
+                Team leadership, work allocation, operational monitoring,
+                technical guidance and performance feedback.
+            </p>
         </div>
 
-        <p style="margin-top:25px;">
-
-            Additional strengths include project delivery,
-            vendor management, SLA governance, stakeholder
-            coordination, incident escalation and management reporting.
-
-        </p>
-
-    </section>
-
-    <!-- Technical Skills -->
-
-
-<section id="skills" class="skills-section">
-  <h2>Technical Skills</h2>
-
-  <div class="skills-grid">
-
-    <div class="skill-card">
-      <h3>IT Infrastructure & Administration</h3>
-      <ul>
-        <li>Windows Server Administration</li>
-        <li>Active Directory, DNS, DHCP and Group Policy</li>
-        <li>Server Monitoring and Troubleshooting</li>
-        <li>File Servers and Mail Server Administration</li>
-        <li>Patch Management and Backup Operations</li>
-      </ul>
+        <div class="leadership-card">
+            <div class="leadership-number">40+</div>
+            <h3>Cross-site Engineering Coordination</h3>
+            <p>
+                Broader technical leadership, coordination, technical
+                support and knowledge sharing across multiple locations.
+            </p>
+        </div>
     </div>
-
-    <div class="skill-card">
-      <h3>Virtualisation & Hyperconverged Infrastructure</h3>
-      <ul>
-        <li>VMware vSphere and ESXi</li>
-        <li>Nutanix AHV and Prism</li>
-        <li>Nutanix Cluster Administration</li>
-        <li>Virtual Machine Management</li>
-        <li>Storage and Infrastructure Management</li>
-      </ul>
-    </div>
-
-    <div class="skill-card">
-      <h3>Networking & Security</h3>
-      <ul>
-        <li>LAN, WAN, VLAN and TCP/IP</li>
-        <li>Aruba Switches and Wireless Access Points</li>
-        <li>FortiGate Firewall Administration</li>
-        <li>Palo Alto and SonicWall Firewall Administration</li>
-        <li>VPN, Network Security and Troubleshooting</li>
-      </ul>
-    </div>
-
-    <div class="skill-card">
-      <h3>Cloud Platforms</h3>
-      <ul>
-        <li>Amazon Web Services (AWS)</li>
-        <li>EC2, S3, IAM and CloudWatch fundamentals</li>
-        <li>AWS CLI Fundamentals</li>
-        <li>Microsoft Azure Fundamentals</li>
-        <li>Cloud Operations and Administration</li>
-      </ul>
-    </div>
-
-    <div class="skill-card">
-      <h3>Linux & Automation</h3>
-      <ul>
-        <li>Rocky Linux and Linux Administration</li>
-        <li>Linux User, Permission and Service Management</li>
-        <li>LVM and Storage Management</li>
-        <li>Basic Python and Bash Scripting</li>
-        <li>Ansible Fundamentals</li>
-      </ul>
-    </div>
-
-    <div class="skill-card">
-      <h3>DevOps & IT Tools</h3>
-      <ul>
-        <li>Docker Installation and Administration</li>
-        <li>GitLab CE Administration and Upgrades</li>
-        <li>GitLab Runner Configuration</li>
-        <li>Microsoft 365 Administration</li>
-        <li>Antivirus and Endpoint Security Support</li>
-      </ul>
-    </div>
-
-  </div>
 </section>
 
-    
-<section id="certifications" class="certifications-section">
-  <h2>Certifications & Professional Training</h2>
-
-  <div class="certifications-grid">
-
-    <div class="certification-card featured-certification">
-      <h3>AWS Certified CloudOps Engineer – Associate</h3>
-      <p class="certification-provider">Amazon Web Services (AWS)</p>
-      <span class="certification-status">Professional Certification</span>
-        <p class="certification-date">Credential ID: cca6bde490674f7d963b40767e010f69</p>
-        <p class="certification-date">link : https://cp.certmetrics.com/amazon/en/public/verify/credential/cca6bde490674f7d963b40767e010f69</p>
-      <p class="certification-date">Achieved: December 2026</p>
-    </div>
-
-    <div class="certification-card">
-      <h3>CCNA</h3>
-      <p class="certification-provider">Cisco Networking Academy / Training</p>
-      <span class="certification-status">Training Completed</span>
-    </div>
-
-    <div class="certification-card">
-      <h3>FortiGate Firewall</h3>
-      <p class="certification-provider">Fortinet Technology</p>
-      <span class="certification-status">Training Completed</span>
-    </div>
-
-    <div class="certification-card">
-      <h3>Palo Alto Firewall</h3>
-      <p class="certification-provider">Palo Alto Networks Technology</p>
-      <span class="certification-status">Training Completed</span>
-    </div>
-
-  </div>
-</section>
-
-    <!-- Enterprise Projects -->
-
-    <section id="projects">
-
-        <h2>Selected Enterprise Projects</h2>
-
-        
-
-<div class="project-card">
-  <h3>Enterprise Active Directory Domain Migration</h3>
-  <p class="project-category">Active Directory | Windows Server | ADMT</p>
-  <ul>
-    <li>Implemented and prepared the Active Directory testing environment to validate migration activities.</li>
-    <li>Educated and guided technical teams on migration procedures and testing activities.</li>
-    <li>Coordinated migration activities across teams for an environment involving 1,000+ user accounts.</li>
-    <li>Provided technical assistance and troubleshooting support whenever teams encountered migration challenges.</li>
-    <li>Supported OU exports and Group Policy backups as part of migration preparation.</li>
-    <li>Worked with teams to validate migration procedures before production implementation.</li>
-  </ul>
-</div>
-
-
-      
-<div class="project-card">
-  <h3>Enterprise Network Infrastructure Planning & Implementation</h3>
-  <p class="project-category">Network Architecture | Aruba Switching | VLAN | Firewall</p>
-
-<ul>
-  <li>Led the planning, design and implementation of enterprise network infrastructure.</li>
-  <li>Designed network architecture covering Aruba core switches, access switches, VLANs and firewall connectivity.</li>
-  <li>Planned and implemented VLAN segmentation for servers, users, biometric devices, guest Wi-Fi, CCTV, management and other network services.</li>
-  <li>Configured and validated VLAN connectivity across core and access switches.</li>
-  <li>Guided junior engineers during implementation activities, including access switch configuration.</li>
-  <li>Handled network integration, inter-VLAN connectivity validation and troubleshooting.</li>
-</ul>
-
-</div>
-
-            
-<div class="project-card">
-  <h3>Nutanix Hyperconverged Infrastructure Implementation</h3>
-  <p class="project-category">Nutanix | AHV | Prism | Virtualisation</p>
-  <ul>
-    <li>Independently implemented a four-node Nutanix cluster with technical guidance and support from the Nutanix team.</li>
-    <li>Configured and managed Nutanix AHV hosts and Controller VMs (CVMs).</li>
-    <li>Configured and managed cluster resources, storage pools and containers.</li>
-    <li>Administered virtual machines through Nutanix Prism Element.</li>
-    <li>Monitored cluster health, storage utilisation and infrastructure performance.</li>
-    <li>Performed infrastructure troubleshooting and coordinated with the Nutanix team for technical escalations.</li>
-  </ul>
-</div>
-
-        
-
-<div class="project-card">
-  <h3>Enterprise Firewall Implementation & High Availability</h3>
-  <p class="project-category">SonicWall | Firewall HA | Dual ISP | Network Security</p>
-  <ul>
-    <li>Independently planned and implemented the SonicWall firewall infrastructure.</li>
-    <li>Configured firewall high availability (HA) and integrated dual ISP connectivity.</li>
-    <li>Handled firewall interface configuration, routing, security policies and network integration.</li>
-    <li>Managed the complete internal implementation after ISP providers delivered the internet links.</li>
-    <li>Performed connectivity validation, configuration troubleshooting and network testing.</li>
-    <li>Used official SonicWall documentation and independent technical research to complete the implementation.</li>
-  </ul>
-</div>
-
-        
-<div class="project-card">
-  <h3>GitLab CE Implementation, Administration & Upgrade</h3>
-  <p class="project-category">GitLab CE | Linux | Docker | SSL | GitLab Runner</p>
-  <ul>
-    <li>Independently handled GitLab Community Edition installation, configuration and administration.</li>
-    <li>Performed GitLab CE version upgrades from 17.1 to 18.x.</li>
-    <li>Configured SSL certificates and worked on certificate-related troubleshooting.</li>
-    <li>Configured and managed GitLab Runner using Docker.</li>
-    <li>Handled GitLab service monitoring, maintenance and technical troubleshooting.</li>
-    <li>Used technical documentation and self-directed learning to implement and maintain the platform.</li>
-  </ul>
-</div>
-
-        
-<div class="project-card">
-  <h3>Multi-Site IT Infrastructure Operations & Team Leadership</h3>
-  <p class="project-category">IT Infrastructure | Team Leadership | Multi-Site Operations</p>
-  <ul>
-    <li>Led IT infrastructure operations and technical support across multiple business locations.</li>
-    <li>Managed and guided 15 direct team members responsible for infrastructure operations and support.</li>
-    <li>Provided technical leadership, guidance and coordination to a broader group of 40+ engineers across multiple sites.</li>
-    <li>Oversaw Windows Server, Active Directory, VMware, Nutanix, networking and firewall infrastructure.</li>
-    <li>Coordinated infrastructure implementations, migrations, maintenance and troubleshooting activities.</li>
-    <li>Worked with site engineers and stakeholders to maintain service availability and resolve critical infrastructure issues.</li>
-    <li>Supported infrastructure security, operational standards, documentation and audit requirements.</li>
-  </ul>
-</div>
-
-    </section>
-
-<!-- Professional Experience Section -->
-
-<section id="experience" class="experience-section">
-
+<!-- Professional Experience -->
+<section id="experience">
     <h2>Professional Experience</h2>
 
     <div class="experience-timeline">
 
-        <!-- Inspace Technologies -->
-
         <div class="experience-card">
             <h3>Infrastructure Team Lead</h3>
             <h4>INSPACE TECHNOLOGIES</h4>
-            <div class="experience-meta">
-                June 2016 – November 2026 | Chennai
-            </div>
-
+            <div class="experience-meta">June 2016 – November 2026 | Chennai</div>
             <ul>
-                <li>Led enterprise IT infrastructure operations
-                    and technical support.</li>
-
-                <li>Managed 15 direct team members and
-                    coordinated technical operations across
-                    40+ engineers.</li>
-
+                <li>Led enterprise IT infrastructure operations and technical support.</li>
+                <li>Managed 15 direct team members and coordinated technical operations across 40+ engineers.</li>
                 <li>Administered enterprise Windows Server, Active Directory, Nutanix, VMware and Carbonio mail server environments.</li>
-
-                <li>Handled network infrastructure,
-                    firewall administration and IT security.</li>
-
-                <li>Coordinated multi-site infrastructure
-                    implementations, migrations and operations.</li>
+                <li>Handled network infrastructure, firewall administration and IT security.</li>
+                <li>Coordinated multi-site infrastructure implementations, migrations and operations.</li>
             </ul>
         </div>
-       
-<!-- Yeldi Softcom -->
 
-<div class="experience-card">
-    <h3>Network Administrator</h3>
-    <h4>YELDI SOFTCOM</h4>
-
-    <div class="experience-meta">
-        April 2015 – June 2016 | Chennai
-    </div>
-
-    <ul>
-        <li>Managed and maintained network infrastructure.</li>
-
-        <li>Administered firewall security and network connectivity.</li>
-
-        <li>Configured and maintained network switches and wireless infrastructure.</li>
-
-        <li>Handled server administration, monitoring and troubleshooting.</li>
-
-        <li>Provided network infrastructure support and resolved technical issues.</li>
-    </ul>
-</div>
-
-
-<!-- Formoplastic - IT Consultant -->
-
-<div class="experience-card">
-    <h3>IT Consultant</h3>
-    <h4>FORMOPLASTIC</h4>
-
-    <div class="experience-meta">
-        November 2014 – April 2015 | Chennai
-    </div>
-
-    <ul>
-        <li>Managed end-to-end IT infrastructure operations,
-            including desktop support, servers and network administration.</li>
-
-        <li>Implemented and administered MailEnable mail
-            server for internal email communication across
-            approximately 75 systems.</li>
-
-        <li>Administered Windows Active Directory,
-            File Server and Tally Server environments.</li>
-
-        <li>Configured and managed FortiGate firewall
-            for network security and internet connectivity.</li>
-
-        <li>Handled IT infrastructure troubleshooting,
-            system maintenance and end-user technical support.</li>
-    </ul>
-</div>
-
-
-
-<!-- BBCL - System Administrator -->
-
-<div class="experience-card">
-    <h3>System Administrator</h3>
-    <h4>BBCL</h4>
-
-    <div class="experience-meta">
-        April 2014 – November 2014 | Chennai
-    </div>
-
-    <ul>
-        <li>Administered and maintained an infrastructure
-            environment consisting of approximately 10 servers.</li>
-
-        <li>Managed Windows Server environments,
-            Active Directory and application servers.</li>
-
-        <li>Administered FortiGate firewall and handled
-            network connectivity and security.</li>
-
-        <li>Managed Microsoft Office 365 administration
-            and supported organisational IT services.</li>
-
-        <li>Performed server monitoring, maintenance,
-            troubleshooting and IT infrastructure support.</li>
-    </ul>
-</div>
-
-
-<!-- Formoplastic - IT Executive -->
-
-<div class="experience-card">
-    <h3>IT Executive</h3>
-    <h4>FORMOPLASTIC</h4>
-
-    <div class="experience-meta">
-        March 2011 – March 2013 | Chennai
-    </div>
-
-    <ul>
-        <li>Handled day-to-day IT infrastructure operations,
-            including desktop, server and network support.</li>
-
-        <li>Maintained Windows Server, Active Directory
-            and internal file-sharing services.</li>
-
-        <li>Supported internal email communication,
-            business applications and Tally operations.</li>
-
-        <li>Assisted with firewall administration,
-            network connectivity and IT security.</li>
-
-        <li>Provided technical support, system maintenance
-            and troubleshooting for end users.</li>
-    </ul>
-</div>
-
-      
-<!-- ITech Services - Senior Technical Engineer -->
-
-<div class="experience-card">
-  <h3>Senior Technical Engineer</h3>
-  <h4>ITECH SERVICES</h4>
-  <div class="experience-meta">November 2009 – February 2011 | Chennai</div>
-  <ul>
-    <li>Provided customer support for antivirus product installation, configuration and troubleshooting.</li>
-    <li>Handled antivirus product support and basic firewall configuration.</li>
-    <li>Provided product-level technical assistance to business partners and channel partners.</li>
-    <li>Assisted customers with product deployment, configuration and technical problem resolution.</li>
-    <li>Supported business partners in resolving customer technical issues and escalations.</li>
-  </ul>
-</div>
-
-    <div class="experience-card">
-  <h3>Technical Engineer</h3>
-  <h4>RAKSHA TECHNOLOGY</h4>
-  <div class="experience-meta">July 2005 – September 2009</div>
-  <ul>
-    <li>Provided customer support for antivirus (AV) products.</li>
-    <li>Handled antivirus installation, configuration and troubleshooting.</li>
-    <li>Assisted customers with antivirus-related technical issues.</li>
-    <li>Provided product support and resolved customer technical queries.</li>
-  </ul>
-</div>
         <div class="experience-card">
-  <h3>System Engineer</h3>
-  <h4>SAI COMPUTERS</h4>
-  <div class="experience-meta">May 2004 – June 2005</div>
-  <ul>
-    <li>Provided desktop-level technical support to customers.</li>
-    <li>Assembled desktop PCs and performed hardware troubleshooting.</li>
-    <li>Installed and configured operating systems.</li>
-    <li>Installed and supported application software and other desktop utilities.</li>
-    <li>Diagnosed and resolved hardware and software-related issues.</li>
-  </ul>
-</div>
+            <h3>Network Administrator</h3>
+            <h4>YELDI SOFTCOM</h4>
+            <div class="experience-meta">April 2015 – June 2016 | Chennai</div>
+            <ul>
+                <li>Managed and maintained network infrastructure.</li>
+                <li>Administered firewall security and network connectivity.</li>
+                <li>Configured and maintained network switches and wireless infrastructure.</li>
+                <li>Handled server administration, monitoring and troubleshooting.</li>
+                <li>Provided network infrastructure support and resolved technical issues.</li>
+            </ul>
+        </div>
 
+        <div class="experience-card">
+            <h3>IT Consultant</h3>
+            <h4>FORMOPLASTIC</h4>
+            <div class="experience-meta">November 2014 – April 2015 | Chennai</div>
+            <ul>
+                <li>Managed end-to-end IT infrastructure operations, including desktop support, servers and network administration.</li>
+                <li>Implemented and administered MailEnable mail server for internal email communication across approximately 75 systems.</li>
+                <li>Administered Windows Active Directory, File Server and Tally Server environments.</li>
+                <li>Configured and managed FortiGate firewall for network security and internet connectivity.</li>
+                <li>Handled IT infrastructure troubleshooting, system maintenance and end-user technical support.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <h3>System Administrator</h3>
+            <h4>BBCL</h4>
+            <div class="experience-meta">April 2014 – November 2014 | Chennai</div>
+            <ul>
+                <li>Administered and maintained an infrastructure environment consisting of approximately 10 servers.</li>
+                <li>Managed Windows Server environments, Active Directory and application servers.</li>
+                <li>Administered FortiGate firewall and handled network connectivity and security.</li>
+                <li>Managed Microsoft Office 365 administration and supported organisational IT services.</li>
+                <li>Performed server monitoring, maintenance, troubleshooting and IT infrastructure support.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <h3>IT Executive</h3>
+            <h4>FORMOPLASTIC</h4>
+            <div class="experience-meta">March 2011 – March 2013 | Chennai</div>
+            <ul>
+                <li>Handled day-to-day IT infrastructure operations, including desktop, server and network support.</li>
+                <li>Maintained Windows Server, Active Directory and internal file-sharing services.</li>
+                <li>Supported internal email communication, business applications and Tally operations.</li>
+                <li>Assisted with firewall administration, network connectivity and IT security.</li>
+                <li>Provided technical support, system maintenance and troubleshooting for end users.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <h3>Senior Technical Engineer</h3>
+            <h4>ITECH SERVICES</h4>
+            <div class="experience-meta">November 2009 – February 2011 | Chennai</div>
+            <ul>
+                <li>Provided customer support for antivirus product installation, configuration and troubleshooting.</li>
+                <li>Handled antivirus product support and basic firewall configuration.</li>
+                <li>Provided product-level technical assistance to business partners and channel partners.</li>
+                <li>Assisted customers with product deployment, configuration and technical problem resolution.</li>
+                <li>Supported business partners in resolving customer technical issues and escalations.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <h3>Technical Engineer</h3>
+            <h4>RAKSHA TECHNOLOGY</h4>
+            <div class="experience-meta">July 2005 – September 2009</div>
+            <ul>
+                <li>Provided customer support for antivirus (AV) products.</li>
+                <li>Handled antivirus installation, configuration and troubleshooting.</li>
+                <li>Assisted customers with antivirus-related technical issues.</li>
+                <li>Provided product support and resolved customer technical queries.</li>
+            </ul>
+        </div>
+
+        <div class="experience-card">
+            <h3>System Engineer</h3>
+            <h4>SAI COMPUTERS</h4>
+            <div class="experience-meta">May 2004 – June 2005</div>
+            <ul>
+                <li>Provided desktop-level technical support to customers.</li>
+                <li>Assembled desktop PCs and performed hardware troubleshooting.</li>
+                <li>Installed and configured operating systems.</li>
+                <li>Installed and supported application software and other desktop utilities.</li>
+                <li>Diagnosed and resolved hardware and software-related issues.</li>
+            </ul>
+        </div>
+
+    </div>
 </section>
-    <!-- Certification and Education -->
 
-    <section id="education">
+<!-- Technical Skills -->
+<section id="skills">
+    <h2>Technical Skills</h2>
 
-        <h2>Certification & Education</h2>
+    <div class="skills-grid">
 
-        <h3>AWS Certified CloudOps Engineer – Associate</h3>
+        <div class="skill-card">
+            <h3>IT Infrastructure & Administration</h3>
+            <ul>
+                <li>Windows Server Administration</li>
+                <li>Active Directory, DNS, DHCP and Group Policy</li>
+                <li>Server Monitoring and Troubleshooting</li>
+                <li>File Servers and Mail Server Administration</li>
+                <li>Patch Management and Backup Operations</li>
+            </ul>
+        </div>
 
-        <p>
-            Amazon Web Services | Issued December 2026
-        </p>
+        <div class="skill-card">
+            <h3>Virtualisation & Hyperconverged Infrastructure</h3>
+            <ul>
+                <li>VMware vSphere and ESXi</li>
+                <li>Nutanix AHV and Prism</li>
+                <li>Nutanix Cluster Administration</li>
+                <li>Virtual Machine Management</li>
+                <li>Storage and Infrastructure Management</li>
+            </ul>
+        </div>
 
-        <h3>Diploma in Computer Technology</h3>
+        <div class="skill-card">
+            <h3>Networking & Security</h3>
+            <ul>
+                <li>LAN, WAN, VLAN and TCP/IP</li>
+                <li>Aruba Switches and Wireless Access Points</li>
+                <li>FortiGate Firewall Administration</li>
+                <li>Palo Alto and SonicWall Firewall Administration</li>
+                <li>VPN, Network Security and Troubleshooting</li>
+            </ul>
+        </div>
 
-        <p>
-            Srinivasa Subbaraya Polytechnic College |
-            DOTE Tamil Nadu | 2001–2004
-        </p>
+        <div class="skill-card">
+            <h3>Cloud Platforms</h3>
+            <ul>
+                <li>Amazon Web Services (AWS)</li>
+                <li>EC2, S3, IAM and CloudWatch Fundamentals</li>
+                <li>AWS CLI Fundamentals</li>
+                <li>Microsoft Azure Fundamentals</li>
+                <li>Cloud Operations and Administration</li>
+            </ul>
+        </div>
 
-        <p>
-            Additional professional development: CCNA coursework,
-            FortiGate and Palo Alto firewall training,
-            Docker and GitLab CE administration.
-        </p>
+        <div class="skill-card">
+            <h3>Linux & Automation</h3>
+            <ul>
+                <li>Rocky Linux and Linux Administration</li>
+                <li>Linux User, Permission and Service Management</li>
+                <li>LVM and Storage Management</li>
+                <li>Basic Python and Bash Scripting</li>
+                <li>Ansible Fundamentals</li>
+            </ul>
+        </div>
 
-    </section>
+        <div class="skill-card">
+            <h3>DevOps & IT Tools</h3>
+            <ul>
+                <li>Docker Installation and Administration</li>
+                <li>GitLab CE Administration and Upgrades</li>
+                <li>GitLab Runner Configuration</li>
+                <li>Microsoft 365 Administration</li>
+                <li>Antivirus and Endpoint Security Support</li>
+            </ul>
+        </div>
 
-    <!-- Consulting Services -->
+    </div>
+</section>
 
-    <section id="services">
+<!-- Certifications -->
+<section id="certifications">
+    <h2>Certifications & Professional Training</h2>
 
-        <h2>IT Consulting & Freelance Services</h2>
+    <div class="cert-grid">
 
-        <p>
-            Supporting organisations with practical IT
-            infrastructure administration and technology operations.
-        </p>
+        <div class="cert-card primary">
+            <h3>AWS Certified CloudOps Engineer – Associate</h3>
+            <p>Amazon Web Services (AWS)</p>
+            <span class="cert-status">Professional Certification</span>
+            <p>Achieved: December 2026</p>
+            <p>
+                <a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/cca6bde490674f7d963b40767e010f69"
+                   target="_blank" rel="noopener noreferrer">
+                    Verify AWS Credential
+                </a>
+            </p>
+        </div>
 
-        <ul class="services-list">
+        <div class="cert-card">
+            <h3>CCNA</h3>
+            <p>Cisco Networking Academy / Training</p>
+            <span class="cert-status">Training Completed</span>
+        </div>
 
-            <li>Windows Server and Active Directory administration</li>
+        <div class="cert-card">
+            <h3>FortiGate Firewall</h3>
+            <p>Fortinet Technology</p>
+            <span class="cert-status">Training Completed</span>
+        </div>
 
-            <li>Linux server administration and troubleshooting</li>
+        <div class="cert-card">
+            <h3>Palo Alto Firewall</h3>
+            <p>Palo Alto Networks Technology</p>
+            <span class="cert-status">Training Completed</span>
+        </div>
 
-            <li>Network infrastructure and VLAN support</li>
+    </div>
+</section>
 
-            <li>Firewall and network security administration</li>
+<!-- Enterprise Projects -->
+<section id="projects">
+    <h2>Selected Enterprise Projects</h2>
 
-            <li>Nutanix and VMware infrastructure support</li>
+    <div class="project-list">
 
-            <li>Backup, disaster recovery and infrastructure assessment</li>
+        <div class="project-card">
+            <h3>Enterprise Active Directory Domain Migration</h3>
+            <div class="project-tech">Active Directory | Windows Server | ADMT</div>
+            <ul>
+                <li>Implemented and prepared the Active Directory testing environment to validate migration activities.</li>
+                <li>Educated and guided technical teams on migration procedures and testing activities.</li>
+                <li>Coordinated migration activities across teams for an environment involving 1,000+ user accounts.</li>
+                <li>Provided technical assistance and troubleshooting support whenever teams encountered migration challenges.</li>
+                <li>Supported OU exports and Group Policy backups as part of migration preparation.</li>
+                <li>Worked with teams to validate migration procedures before production implementation.</li>
+            </ul>
+        </div>
 
-            <li>Cloud operations and infrastructure support</li>
+        <div class="project-card">
+            <h3>Enterprise Network Infrastructure Planning & Implementation</h3>
+            <div class="project-tech">Network Architecture | Aruba Switching | VLAN | Firewall</div>
+            <ul>
+                <li>Led the planning, design and implementation of enterprise network infrastructure.</li>
+                <li>Designed network architecture covering core switches, access switches, VLANs and firewall connectivity.</li>
+                <li>Coordinated and guided junior engineers during implementation activities, including access switch configuration.</li>
+                <li>Planned and implemented VLAN segmentation for servers, users, CCTV, wireless and other network services.</li>
+                <li>Managed network connectivity, configuration validation and implementation troubleshooting.</li>
+                <li>Coordinated network implementation activities to ensure reliable connectivity across the infrastructure.</li>
+            </ul>
+        </div>
 
-        </ul>
+        <div class="project-card">
+            <h3>Nutanix Hyperconverged Infrastructure Implementation</h3>
+            <div class="project-tech">Nutanix | AHV | Prism | Virtualisation</div>
+            <ul>
+                <li>Independently implemented a four-node Nutanix cluster with technical guidance and support from the Nutanix team.</li>
+                <li>Configured and managed Nutanix AHV hosts and Controller VMs (CVMs).</li>
+                <li>Configured and managed cluster resources, storage pools and containers.</li>
+                <li>Administered virtual machines through Nutanix Prism Element.</li>
+                <li>Monitored cluster health, storage utilisation and infrastructure performance.</li>
+                <li>Performed infrastructure troubleshooting and coordinated with the Nutanix team for technical escalations.</li>
+            </ul>
+        </div>
 
-    </section>
+        <div class="project-card">
+            <h3>Enterprise Firewall Implementation & High Availability</h3>
+            <div class="project-tech">SonicWall | Firewall HA | Dual ISP | Network Security</div>
+            <ul>
+                <li>Independently planned and implemented the SonicWall firewall infrastructure.</li>
+                <li>Configured firewall high availability (HA) and integrated dual ISP connectivity.</li>
+                <li>Handled firewall interface configuration, routing, security policies and network integration.</li>
+                <li>Managed the complete internal implementation after ISP providers delivered the internet links.</li>
+                <li>Performed connectivity validation, configuration troubleshooting and network testing.</li>
+                <li>Used official SonicWall documentation and independent technical research to complete the implementation.</li>
+            </ul>
+        </div>
 
-    <!-- Professional Collaboration -->
+        <div class="project-card">
+            <h3>GitLab CE Implementation, Administration & Upgrade</h3>
+            <div class="project-tech">GitLab CE | Linux | Docker | SSL | GitLab Runner</div>
+            <ul>
+                <li>Independently handled GitLab Community Edition installation, configuration and administration.</li>
+                <li>Performed GitLab CE version upgrades from 17.1 to 18.x.</li>
+                <li>Configured SSL certificates and worked on certificate-related troubleshooting.</li>
+                <li>Configured and managed GitLab Runner using Docker.</li>
+                <li>Handled GitLab service monitoring, maintenance and technical troubleshooting.</li>
+                <li>Used technical documentation and self-directed learning to implement and maintain the platform.</li>
+            </ul>
+        </div>
 
-    <section id="contact">
+        <div class="project-card">
+            <h3>Multi-Site IT Infrastructure Operations & Team Leadership</h3>
+            <div class="project-tech">IT Infrastructure | Team Leadership | Multi-Site Operations</div>
+            <ul>
+                <li>Led IT infrastructure operations and technical support across multiple business locations.</li>
+                <li>Managed and guided 15 direct team members responsible for infrastructure operations and support.</li>
+                <li>Provided technical leadership, guidance and coordination to a broader group of 40+ engineers across multiple sites.</li>
+                <li>Oversaw Windows Server, Active Directory, VMware, Nutanix, networking and firewall infrastructure.</li>
+                <li>Coordinated infrastructure implementations, migrations, maintenance and troubleshooting activities.</li>
+                <li>Worked with site engineers and stakeholders to maintain service availability and resolve critical infrastructure issues.</li>
+                <li>Supported infrastructure security, operational standards, documentation and audit requirements.</li>
+            </ul>
+        </div>
 
-        <h2>Professional Collaboration</h2>
+    </div>
+</section>
 
-        <p>
-            Open to suitable IT infrastructure leadership
-            opportunities, cloud operations roles, technical
-            collaboration and freelance infrastructure support projects.
-        </p>
+<!-- Services -->
+<section id="services">
+    <h2>IT Infrastructure & Technical Services</h2>
 
-        <p>
-            For professional enquiries, please connect through
-            LinkedIn or request my contact details.
-        </p>
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Server Administration</h3>
+            <p>Windows Server, Active Directory, Linux, server maintenance and troubleshooting.</p>
+        </div>
 
-    </section>
+        <div class="service-card">
+            <h3>Network & Security</h3>
+            <p>Network infrastructure, VLANs, firewall configuration and connectivity troubleshooting.</p>
+        </div>
 
-    <!-- Footer -->
+        <div class="service-card">
+            <h3>Virtualisation</h3>
+            <p>VMware and Nutanix infrastructure administration and virtual machine management.</p>
+        </div>
 
-    <footer>
+        <div class="service-card">
+            <h3>Cloud Operations</h3>
+            <p>AWS cloud operations, EC2, S3, IAM and infrastructure support.</p>
+        </div>
 
-        <p>
-            © 2026 Vijayabalan Muthusamy
-        </p>
+        <div class="service-card">
+            <h3>DevOps Tools</h3>
+            <p>GitLab CE administration, Docker and GitLab Runner configuration.</p>
+        </div>
 
-        <p>
-            IT Infrastructure | Cloud Operations |
-            Technology Leadership
-        </p>
+        <div class="service-card">
+            <h3>IT Infrastructure Consulting</h3>
+            <p>Infrastructure planning, implementation coordination and technical support.</p>
+        </div>
+    </div>
+</section>
 
-        <p>
-            Professional Portfolio
-        </p>
+<!-- Contact -->
+<section id="contact">
+    <h2>Connect With Me</h2>
+    <p>
+        I am open to professional opportunities, technical discussions
+        and IT infrastructure projects.
+    </p>
+    <p>
+        <strong>GitHub:</strong>
+        <a href="https://github.com/vijayabalanmu"
+           target="_blank" rel="noopener noreferrer">
+            github.com/vijayabalanmu
+        </a>
+    </p>
+    <p>
+        <strong>Portfolio:</strong>
+        <a href="https://vijayabalanmu.github.io/"
+           target="_blank" rel="noopener noreferrer">
+            vijayabalanmu.github.io
+        </a>
+    </p>
+</section>
 
-    </footer>
+<footer>
+    <p>© 2026 Vijayabalan Muthusamy | Professional IT Portfolio</p>
+    <p>IT Infrastructure | Cloud Operations | Network & Security</p>
+</footer>
 
 </body>
 </html>
