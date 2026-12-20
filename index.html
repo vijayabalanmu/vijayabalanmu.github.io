@@ -4,118 +4,489 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vijayabalan Muthusamy | IT Infrastructure & Cloud</title>
+
+<title>Vijayabalan Muthusamy | IT Infrastructure & Cloud Professional</title>
+
+<meta name="description" content="Vijayabalan Muthusamy - IT Infrastructure and Cloud Operations professional with 21+ years of experience in enterprise infrastructure, leadership, virtualization and networking.">
+
 <style>
-* { box-sizing: border-box; }
-body {
+* {
   margin: 0;
-  font-family: Arial, sans-serif;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
   background: #f4f7fb;
   color: #263449;
   line-height: 1.7;
 }
-header {
+
+nav {
   background: #10243e;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
   color: white;
-  padding: 55px 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #dce8f5;
+  text-decoration: none;
+  margin-left: 17px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #65c5ff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #10243e, #174c7a);
+  color: white;
+  padding: 85px 20px;
   text-align: center;
 }
-header h1 { margin-bottom: 5px; }
-header p { color: #cbd8e8; }
-main { max-width: 950px; margin: auto; padding: 25px; }
-section {
-  background: white;
-  padding: 25px;
-  margin: 20px 0;
-  border-radius: 10px;
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
 }
-h2 { color: #1261a0; }
-.skills span {
+
+.hero h2 {
+  color: #8dd3ff;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.hero p {
+  margin-top: 18px;
+  color: #dce8f5;
+  font-size: 17px;
+}
+
+.hero .button {
   display: inline-block;
-  background: #e8f1fa;
-  padding: 7px 13px;
-  margin: 5px;
-  border-radius: 5px;
+  margin-top: 25px;
+  background: #ffffff;
+  color: #174c7a;
+  padding: 11px 23px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
 }
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 35px 22px;
+}
+
+.section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(20, 50, 80, 0.06);
+}
+
+.section h2 {
+  color: #1261a0;
+  margin-bottom: 18px;
+  font-size: 25px;
+}
+
+.section h3 {
+  color: #174c7a;
+  margin-bottom: 8px;
+}
+
+.section p {
+  margin-bottom: 12px;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.metric {
+  background: #eaf3fb;
+  padding: 20px 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.metric strong {
+  display: block;
+  font-size: 27px;
+  color: #1261a0;
+}
+
+.metric span {
+  font-size: 13px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.project {
+  background: #f4f8fc;
+  padding: 20px;
+  border-left: 4px solid #2385c5;
+  border-radius: 7px;
+}
+
+.project h3 {
+  font-size: 17px;
+}
+
+.project p {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  background: #e8f1fa;
+  color: #174c7a;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+ul {
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.leadership {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 15px;
+}
+
+.leadership div {
+  padding: 20px;
+  background: #eaf3fb;
+  border-radius: 8px;
+}
+
+.leadership strong {
+  font-size: 25px;
+  color: #1261a0;
+  display: block;
+}
+
 footer {
   background: #10243e;
   color: white;
   text-align: center;
-  padding: 20px;
+  padding: 25px 15px;
+  font-size: 14px;
+}
+
+@media(max-width: 700px) {
+  nav {
+    justify-content: center;
+  }
+  nav a {
+    margin: 5px;
+  }
+  .hero h1 {
+    font-size: 29px;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid, .leadership {
+    grid-template-columns: 1fr;
+  }
+  .section {
+    padding: 22px;
+  }
 }
 </style>
 </head>
+
 <body>
 
-<header>
+<nav>
+  <div class="logo">VM | Portfolio</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+  </div>
+</nav>
+
+<header class="hero">
   <h1>Vijayabalan Muthusamy</h1>
-  <p>IT Infrastructure | Cloud | Systems Administration</p>
-  <p>21 Years of Overall IT Experience</p>
+  <h2>IT Infrastructure | Cloud Operations | Technology Leadership</h2>
+  <p>21+ Years of Overall IT Experience | 10+ Years in Infrastructure</p>
+  <a class="button" href="#about">Explore My Portfolio</a>
 </header>
 
-<main>
-<section>
-  <h2>About Me</h2>
+<main class="container">
+
+<section class="section" id="about">
+  <h2>Professional Profile</h2>
   <p>
-    IT Infrastructure professional with 21 years of overall IT
-    experience and more than 10 years in infrastructure administration.
-    Experienced in managing enterprise IT infrastructure, servers,
-    networking, virtualization and security environments.
+    IT Infrastructure and Operations professional with 21+ years
+    of overall IT experience, including 10+ years focused on
+    enterprise infrastructure administration, delivery and leadership.
   </p>
-</section>
+  <p>
+    Experienced in managing business-critical IT environments,
+    enterprise servers, virtualization, networking, infrastructure
+    security, data-centre deployments and multi-site operations.
+  </p>
+  <p>
+    AWS Certified CloudOps Engineer – Associate, continuously
+    developing practical expertise in Linux, cloud operations
+    and infrastructure automation.
+  </p>
 
-<section>
-  <h2>Professional Certification</h2>
-  <p>AWS Certified CloudOps Engineer – Associate</p>
-</section>
-
-<section>
-  <h2>Technical Expertise</h2>
-  <div class="skills">
-    <span>Windows Server</span>
-    <span>Active Directory</span>
-    <span>VMware</span>
-    <span>Nutanix AHV</span>
-    <span>Networking</span>
-    <span>FortiGate</span>
-    <span>Palo Alto</span>
-    <span>GitLab</span>
-    <span>Docker</span>
-    <span>Linux</span>
-    <span>AWS</span>
-    <span>Azure</span>
+  <div class="metrics">
+    <div class="metric">
+      <strong>21+</strong>
+      <span>Years Overall Experience</span>
+    </div>
+    <div class="metric">
+      <strong>12</strong>
+      <span>Locations Supported</span>
+    </div>
+    <div class="metric">
+      <strong>50</strong>
+      <span>Physical Servers</span>
+    </div>
+    <div class="metric">
+      <strong>200+</strong>
+      <span>Virtual Machines</span>
+    </div>
   </div>
 </section>
 
-<section>
-  <h2>Cloud & Automation Learning</h2>
-  <p>
-    Building practical knowledge in Linux administration,
-    AWS, Python, Ansible, Docker and DevOps automation
-    through hands-on labs and projects.
+<section class="section" id="leadership">
+  <h2>Leadership & Team Management</h2>
+  <div class="leadership">
+    <div>
+      <strong>15</strong>
+      <h3>Direct Team Members</h3>
+      <p>
+        Team leadership, work allocation, operational monitoring,
+        technical guidance and performance feedback.
+      </p>
+    </div>
+    <div>
+      <strong>40+</strong>
+      <h3>Cross-site Engineering Coordination</h3>
+      <p>
+        Broader technical leadership, coordination, technical
+        support and knowledge sharing across multiple locations.
+      </p>
+    </div>
+  </div>
+  <p style="margin-top:20px">
+    Additional strengths include project delivery, vendor management,
+    SLA governance, stakeholder coordination, incident escalation
+    and management reporting.
   </p>
 </section>
 
-<section>
-  <h2>IT Consulting & Freelance Services</h2>
+<section class="section" id="skills">
+  <h2>Technical Expertise</h2>
+  <h3>Servers & Systems</h3>
+  <div class="skills">
+    <span>Windows Server</span>
+    <span>Linux</span>
+    <span>Active Directory</span>
+    <span>DNS</span>
+    <span>DHCP</span>
+    <span>Group Policy</span>
+  </div>
+
+  <h3 style="margin-top:20px">Virtualization & Infrastructure</h3>
+  <div class="skills">
+    <span>Nutanix AHV</span>
+    <span>Nutanix AOS</span>
+    <span>Prism</span>
+    <span>VMware ESXi</span>
+    <span>Hyper-V</span>
+    <span>Data Centre Operations</span>
+  </div>
+
+  <h3 style="margin-top:20px">Networking & Security</h3>
+  <div class="skills">
+    <span>Cisco</span>
+    <span>Aruba</span>
+    <span>HP Switching</span>
+    <span>VLAN</span>
+    <span>LAN / WAN</span>
+    <span>FortiGate</span>
+    <span>SonicWall</span>
+    <span>Check Point</span>
+    <span>Cisco ASA</span>
+  </div>
+
+  <h3 style="margin-top:20px">Cloud & Automation Tools</h3>
+  <div class="skills">
+    <span>AWS</span>
+    <span>Microsoft Azure</span>
+    <span>Docker</span>
+    <span>GitLab CE</span>
+    <span>GitLab Runner</span>
+    <span>PowerShell</span>
+    <span>Python Learning</span>
+    <span>PRTG</span>
+    <span>ServiceNow</span>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <h2>Selected Enterprise Projects</h2>
+  <div class="grid">
+
+    <div class="project">
+      <h3>Active Directory Domain Migration</h3>
+      <p><b>Environment:</b> 12 sites</p>
+      <p>
+        Led and coordinated enterprise Active Directory/domain
+        migration activities to streamline domain infrastructure
+        and centralise identity management.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Enterprise Network Segmentation</h3>
+      <p><b>Environment:</b> 6 sites</p>
+      <p>
+        Designed and implemented enterprise VLAN segmentation
+        to improve network security, traffic isolation and
+        infrastructure management.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Nutanix HCI Implementation</h3>
+      <p><b>Environment:</b> 3 sites</p>
+      <p>
+        Coordinated Nutanix Hyperconverged Infrastructure
+        implementation and administration for enterprise workloads.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Data Centre Infrastructure Deployment</h3>
+      <p><b>Environment:</b> 3 locations</p>
+      <p>
+        Coordinated infrastructure deployment covering power,
+        racks, cabling, networking, wireless and server infrastructure.
+      </p>
+    </div>
+
+    <div class="project">
+      <h3>Enterprise LAN & Wi-Fi Deployment</h3>
+      <p><b>Scope:</b> Multi-site infrastructure</p>
+      <p>
+        Delivered LAN, wireless and guest Wi-Fi infrastructure
+        across enterprise locations.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2>Professional Experience</h2>
+  <h3>Infrastructure Team Lead</h3>
+  <p><b>Inspace Technologies Pvt. Ltd.</b> | June 2016 – November 2026</p>
+  <p>
+    Enterprise IT infrastructure operations and project delivery
+    supporting Kauvery Group of Hospitals and Nielsen environments.
+  </p>
+  <h3 style="margin-top:18px">Earlier Professional Experience</h3>
   <ul>
-    <li>IT Infrastructure Administration</li>
-    <li>Server and Network Troubleshooting</li>
-    <li>Virtualization Support</li>
-    <li>Linux and Cloud Administration</li>
-    <li>IT Infrastructure Assessment and Support</li>
+    <li>Network Administrator – Yeldi Softcom</li>
+    <li>IT Consultant – Formoplastic</li>
+    <li>System Administrator – BBCL</li>
+    <li>Senior Technical Engineer – ITech Services</li>
+    <li>Technical Engineer – Raksha Technology</li>
+    <li>System Engineer – Sai Computers</li>
   </ul>
 </section>
 
-<section>
-  <h2>Contact</h2>
-  <p>Interested in IT infrastructure projects and professional collaboration.</p>
-  <p>Contact details will be added here.</p>
+<section class="section">
+  <h2>Certification & Education</h2>
+  <h3>AWS Certified CloudOps Engineer – Associate</h3>
+  <p>Amazon Web Services | Issued December 2026</p>
+  <h3 style="margin-top:15px">Diploma in Computer Technology</h3>
+  <p>Srinivasa Subbaraya Polytechnic College | DOTE Tamil Nadu | 2001–2004</p>
+  <p>Additional professional development: CCNA coursework,
+  FortiGate and Palo Alto firewall training, Docker and GitLab CE administration.</p>
 </section>
+
+<section class="section" id="services">
+  <h2>IT Consulting & Freelance Services</h2>
+  <p>
+    Supporting organisations with practical IT infrastructure
+    administration and technology operations.
+  </p>
+  <ul>
+    <li>Windows Server and Active Directory administration</li>
+    <li>Linux server administration and troubleshooting</li>
+    <li>Network infrastructure and VLAN support</li>
+    <li>Firewall and network security administration</li>
+    <li>Nutanix and VMware infrastructure support</li>
+    <li>Backup, disaster recovery and infrastructure assessment</li>
+    <li>Cloud operations and infrastructure support</li>
+  </ul>
+</section>
+
+<section class="section">
+  <h2>Professional Collaboration</h2>
+  <p>
+    Open to suitable IT infrastructure leadership opportunities,
+    cloud operations roles, technical collaboration and freelance
+    infrastructure support projects.
+  </p>
+  <p>
+    For professional enquiries, please connect through LinkedIn
+    or request my contact details.
+  </p>
+</section>
+
 </main>
 
 <footer>
-  <p>© 2026 Vijayabalan Muthusamy | Professional Portfolio</p>
+  <p>Vijayabalan Muthusamy | IT Infrastructure & Cloud Professional</p>
+  <p>© 2026 | Professional Portfolio</p>
 </footer>
 
 </body>
