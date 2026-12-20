@@ -243,47 +243,86 @@
             margin-top: 0;
         }
 
-        /* Experience and education */
+/* Professional Experience Timeline */
 
+.experience-section {
+    max-width: 1150px;
+    margin: 60px auto;
+    padding: 40px 25px;
+}
 
-.experience-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
-    margin-top: 30px;
+.experience-section h2 {
+    text-align: center;
+    color: #173b5e;
+    font-size: 32px;
+    margin-bottom: 45px;
+}
+
+.experience-timeline {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
 }
 
 .experience-card {
     background: #ffffff;
-    padding: 25px;
+    border-left: 5px solid #2383a5;
     border-radius: 12px;
-    border-left: 5px solid #1976a5;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    padding: 28px 32px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
 }
 
 .experience-card h3 {
-    color: #173653;
-    margin-bottom: 8px;
+    color: #173b5e;
+    font-size: 22px;
+    margin: 0 0 10px;
 }
 
 .experience-card h4 {
-    color: #1976a5;
-    margin-bottom: 8px;
+    color: #2383a5;
+    font-size: 17px;
+    margin: 0 0 12px;
 }
 
-.experience-card span {
-    color: #666;
-    font-size: 14px;
+.experience-meta {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
 }
 
 .experience-card li {
-    margin-top: 10px;
-    line-height: 1.6;
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 9px;
 }
 
 @media (max-width: 768px) {
-    .experience-container {
-        grid-template-columns: 1fr;
+    .experience-section {
+        padding: 30px 16px;
+    }
+
+    .experience-section h2 {
+        font-size: 27px;
+    }
+
+    .experience-card {
+        padding: 22px 18px;
+    }
+
+    .experience-card h3 {
+        font-size: 20px;
     }
 }
 
