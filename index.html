@@ -245,17 +245,47 @@
 
         /* Experience and education */
 
-        .experience-item {
-            margin-bottom: 25px;
-        }
 
-        .experience-item ul {
-            padding-left: 25px;
-        }
+.experience-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
 
-        .experience-item li {
-            margin-bottom: 10px;
-        }
+.experience-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #1976a5;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.experience-card h3 {
+    color: #173653;
+    margin-bottom: 8px;
+}
+
+.experience-card h4 {
+    color: #1976a5;
+    margin-bottom: 8px;
+}
+
+.experience-card span {
+    color: #666;
+    font-size: 14px;
+}
+
+.experience-card li {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .experience-container {
+        grid-template-columns: 1fr;
+    }
+}
 
         /* Services */
 
