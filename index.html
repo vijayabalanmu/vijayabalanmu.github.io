@@ -51,6 +51,29 @@ nav a:hover {
   color: #65c5ff;
 }
 
+  .hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.hero-photo img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 18px;
+    border: 3px solid white;
+}
 .hero {
   background: linear-gradient(135deg, #10243e, #174c7a);
   color: white;
@@ -247,10 +270,23 @@ footer {
 </nav>
 
 <header class="hero">
-  <h1>Vijayabalan Muthusamy</h1>
-  <h2>IT Infrastructure | Cloud Operations | Technology Leadership</h2>
-  <p>21+ Years of Overall IT Experience | 10+ Years in Infrastructure</p>
-  <a class="button" href="#about">Explore My Portfolio</a>
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1>Vijayabalan Muthusamy</h1>
+            <h2>IT Infrastructure | Cloud Operations |
+                Technology Leadership</h2>
+            <p>21+ Years of Overall IT Experience |
+                10+ Years in Infrastructure</p>
+            <a class="button" href="#about">
+                Explore My Portfolio
+            </a>
+        </div>
+
+        <div class="hero-photo">
+            <img src="profile-photo.webp"
+                 alt="Vijayabalan Muthusamy">
+        </div>
+    </div>
 </header>
 
 <main class="container">
