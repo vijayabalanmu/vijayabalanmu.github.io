@@ -206,23 +206,47 @@
 
         /* Technical skills */
 
-        .skill-group {
-            margin-bottom: 25px;
-        }
 
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
+.skills-section {
+  padding: 40px 20px;
+}
 
-        .skill {
-            background: #e8f3fb;
-            color: #245477;
-            padding: 10px 17px;
-            border-radius: 7px;
-            font-size: 16px;
-        }
+.skills-section h2 {
+  text-align: center;
+  color: #173b59;
+  margin-bottom: 30px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  border-left: 4px solid #278da3;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.skill-card h3 {
+  color: #173b59;
+  font-size: 18px;
+  margin-top: 0;
+}
+
+.skill-card ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
         /* Projects */
 
@@ -492,12 +516,12 @@
             </div>
 
             <div class="stat-card">
-                <h3>12</h3>
+                <h3>12+</h3>
                 Locations Supported
             </div>
 
             <div class="stat-card">
-                <h3>50</h3>
+                <h3>50+</h3>
                 Physical Servers
             </div>
 
@@ -560,78 +584,81 @@
 
     <!-- Technical Skills -->
 
-    <section id="skills">
 
-        <h2>Technical Expertise</h2>
+<section id="skills" class="skills-section">
+  <h2>Technical Skills</h2>
 
-        <div class="skill-group">
+  <div class="skills-grid">
 
-            <h3>Servers & Systems</h3>
+    <div class="skill-card">
+      <h3>IT Infrastructure & Administration</h3>
+      <ul>
+        <li>Windows Server Administration</li>
+        <li>Active Directory, DNS, DHCP and Group Policy</li>
+        <li>Server Monitoring and Troubleshooting</li>
+        <li>File Servers and Mail Server Administration</li>
+        <li>Patch Management and Backup Operations</li>
+      </ul>
+    </div>
 
-            <div class="skill-list">
-                <span class="skill">Windows Server</span>
-                <span class="skill">Linux</span>
-                <span class="skill">Active Directory</span>
-                <span class="skill">DNS</span>
-                <span class="skill">DHCP</span>
-                <span class="skill">Group Policy</span>
-            </div>
+    <div class="skill-card">
+      <h3>Virtualisation & Hyperconverged Infrastructure</h3>
+      <ul>
+        <li>VMware vSphere and ESXi</li>
+        <li>Nutanix AHV and Prism</li>
+        <li>Nutanix Cluster Administration</li>
+        <li>Virtual Machine Management</li>
+        <li>Storage and Infrastructure Management</li>
+      </ul>
+    </div>
 
-        </div>
+    <div class="skill-card">
+      <h3>Networking & Security</h3>
+      <ul>
+        <li>LAN, WAN, VLAN and TCP/IP</li>
+        <li>Aruba Switches and Wireless Access Points</li>
+        <li>FortiGate Firewall Administration</li>
+        <li>Palo Alto and SonicWall Firewall Administration</li>
+        <li>VPN, Network Security and Troubleshooting</li>
+      </ul>
+    </div>
 
-        <div class="skill-group">
+    <div class="skill-card">
+      <h3>Cloud Platforms</h3>
+      <ul>
+        <li>Amazon Web Services (AWS)</li>
+        <li>EC2, S3, IAM and CloudWatch fundamentals</li>
+        <li>AWS CLI Fundamentals</li>
+        <li>Microsoft Azure Fundamentals</li>
+        <li>Cloud Operations and Administration</li>
+      </ul>
+    </div>
 
-            <h3>Virtualization & Infrastructure</h3>
+    <div class="skill-card">
+      <h3>Linux & Automation</h3>
+      <ul>
+        <li>Rocky Linux and Linux Administration</li>
+        <li>Linux User, Permission and Service Management</li>
+        <li>LVM and Storage Management</li>
+        <li>Basic Python and Bash Scripting</li>
+        <li>Ansible Fundamentals</li>
+      </ul>
+    </div>
 
-            <div class="skill-list">
-                <span class="skill">Nutanix AHV</span>
-                <span class="skill">Nutanix AOS</span>
-                <span class="skill">Prism</span>
-                <span class="skill">VMware ESXi</span>
-                <span class="skill">Hyper-V</span>
-                <span class="skill">Data Centre Operations</span>
-            </div>
+    <div class="skill-card">
+      <h3>DevOps & IT Tools</h3>
+      <ul>
+        <li>Docker Installation and Administration</li>
+        <li>GitLab CE Administration and Upgrades</li>
+        <li>GitLab Runner Configuration</li>
+        <li>Microsoft 365 Administration</li>
+        <li>Antivirus and Endpoint Security Support</li>
+      </ul>
+    </div>
 
-        </div>
-
-        <div class="skill-group">
-
-            <h3>Networking & Security</h3>
-
-            <div class="skill-list">
-                <span class="skill">Cisco</span>
-                <span class="skill">Aruba</span>
-                <span class="skill">HP Switching</span>
-                <span class="skill">VLAN</span>
-                <span class="skill">LAN / WAN</span>
-                <span class="skill">FortiGate</span>
-                <span class="skill">SonicWall</span>
-                <span class="skill">Check Point</span>
-                <span class="skill">Cisco ASA</span>
-            </div>
-
-        </div>
-
-        <div class="skill-group">
-
-            <h3>Cloud & Automation Tools</h3>
-
-            <div class="skill-list">
-                <span class="skill">AWS</span>
-                <span class="skill">Microsoft Azure</span>
-                <span class="skill">Docker</span>
-                <span class="skill">GitLab CE</span>
-                <span class="skill">GitLab Runner</span>
-                <span class="skill">PowerShell</span>
-                <span class="skill">Python Learning</span>
-                <span class="skill">PRTG</span>
-                <span class="skill">ServiceNow</span>
-            </div>
-
-        </div>
-
-    </section>
-
+  </div>
+</section>
+ 
     <!-- Enterprise Projects -->
 
     <section id="projects">
