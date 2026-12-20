@@ -248,6 +248,64 @@
   }
 }
 
+ /* Certification */
+        
+.certifications-section {
+  padding: 40px 20px;
+}
+
+.certifications-section h2 {
+  text-align: center;
+  color: #173b59;
+  margin-bottom: 30px;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.certification-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  border-left: 4px solid #278da3;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.featured-certification {
+  border-left-color: #d49a28;
+}
+
+.certification-card h3 {
+  color: #173b59;
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.certification-provider,
+.certification-date {
+  color: #666666;
+  font-size: 14px;
+}
+
+.certification-status {
+  display: inline-block;
+  background: #e8f3f6;
+  color: #17677a;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
         /* Projects */
 
         .projects-grid {
@@ -658,7 +716,41 @@
 
   </div>
 </section>
- 
+
+    
+<section id="certifications" class="certifications-section">
+  <h2>Certifications & Professional Training</h2>
+
+  <div class="certifications-grid">
+
+    <div class="certification-card featured-certification">
+      <h3>AWS Certified CloudOps Engineer – Associate</h3>
+      <p class="certification-provider">Amazon Web Services (AWS)</p>
+      <span class="certification-status">Professional Certification</span>
+      <p class="certification-date">Achieved: December 2026</p>
+    </div>
+
+    <div class="certification-card">
+      <h3>CCNA</h3>
+      <p class="certification-provider">Cisco Networking Academy / Training</p>
+      <span class="certification-status">Training Completed</span>
+    </div>
+
+    <div class="certification-card">
+      <h3>FortiGate Firewall</h3>
+      <p class="certification-provider">Fortinet Technology</p>
+      <span class="certification-status">Training Completed</span>
+    </div>
+
+    <div class="certification-card">
+      <h3>Palo Alto Firewall</h3>
+      <p class="certification-provider">Palo Alto Networks Technology</p>
+      <span class="certification-status">Training Completed</span>
+    </div>
+
+  </div>
+</section>
+
     <!-- Enterprise Projects -->
 
     <section id="projects">
